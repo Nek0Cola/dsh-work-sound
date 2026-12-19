@@ -1,0 +1,3 @@
+- insert:
+    - id: site-soundscape
+      name: '@local/site-soundscape'

@@ -1,0 +1,14 @@
+# Dependencies and caches
+/node_modules/
+/__pycache__/
+*.pyc
+*.pyo
+
+# Build and distribution outputs
+/dist/
+/artifacts/
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+{
+  "name": "@local/site-soundscape",
+  "version": "2.4.0",
+  "private": true,
+  "description": "dsh工作音效: a random work-sound desk for DeepSeek Harness with random pools, pitch variation, section mutes and data-driven sound packs. Ships the CC0 罐头笑声 audience-laughter pack (26 cues).",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "packs",
+    "locale/*.json",
+    "icon.svg",
+    "icon.png",
+    "README.md",
+    "AGENT_INSTALL.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}
